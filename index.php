@@ -14,7 +14,7 @@
     <form action="recebe.php" method="POST">
         <input type="text" name="nome" placeholder="Digite seu nome"/>
         <button type="submit">Enviar</button>
-    </form>
+    </form>     
 
 </body>
 </html>
